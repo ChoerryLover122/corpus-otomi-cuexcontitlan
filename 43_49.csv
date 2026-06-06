@@ -1,0 +1,59 @@
+id,espanol,otomi_original,glosa_morfologica,pagina
+1a,Esta casa es grande.,nʌ rʌ ngǔ ndɨhté,este/art./casa/grande,36
+1b,Esta casa no es grande.,nʌ rʌ ngǔ híngi ndɨhté,este/art./casa/no/grande,36
+1c,Esta casa es chica.,nʌ rʌ ngǔ lěngu,este/art./casa/chico,36
+1d,Esta casa no es chica.,nʌ rʌ ngǔ híngi lěngu,este/art./casa/no/chico,36
+1e,Esta casa es nueva.,nʌ rʌ ngǔ rʌ-raʔyó,este/art./casa/3ª p. cont. pres./nuevo,36
+1f,Esta casa no es nueva.,nʌ rʌ ngǔ híngi rʌ-raʔyó,este/art./casa/no/3ª p. cont. pres.=nuevo,36
+1g,Esta casa es vieja.,nʌ rʌ ngǔ rʌ-dạ́htą ngǔ,este/art./casa/3ª p. cont. pres.=viejo/casa,36
+1h,Esta casa no es vieja.,nʌ rʌ ngǔ híngi rʌ-dạ́htą ngǔ,este/art./casa/no/3ª p. cont. pres.=viejo/casa,36
+1i,Esta casa es blanca.,nʌ rʌ ngǔ rʌ-tʔáši (ngǔ),este/art./casa/3ª p. cont. pres.=blanco/(casa),36
+1j,Esta casa no es blanca.,nʌ rʌ ngǔ híngi rʌ-tʔáši,este/art./casa/no/3ª p. cont. pres.=blanco,36
+2,¿Cómo es esa casa?,ankha kʔʌ rʌ ngǔ,cómo/dem./art./casa,36
+3,¿Qué tan grande es esa casa?,téngu rʌ ndɨhté kʔʌ rʌ ngǔ,cuánto/art./grande/dem./art./casa,36
+4,¿Es nueva esa casa?,rʌ-raʔyó kʔʌ rʌ ngǔ ↑,3ª p. cont. pres.=nuevo/dem./art./casa,36
+5,"Sí, es nueva.",hą̌, rʌ-raʔyó,sí/3ª p. cont. pres.=nuevo,36
+6,"No, no es nueva.","híną, híng(i) rʌ-raʔyó",no/no/3ª p. cont. pres.=nuevo,36
+7a,Sí,hǎ,sí,36
+7b,No,híną,no,36
+8a,Yo soy alto.,rʌ hįci-gí-gó,art./alto=1ª p.=1ª p. enf.,36
+8b,Tú eres alto.,rʌ hįci-kʔí,art./alto=2ª p.,36
+8c,Él es alto.,rʌ hįci,art./alto,36
+8d,Nosotros somos altos (dual excl.).,rʌ hįci-gí-bé,art./alto=1ª p.=dual excl.,36
+8e,Nosotros somos altos (dual incl.).,rʌ hįci-gí-wí,art./alto=1ª p.=dual excl.,36
+8f,Ustedes son altos (dual).,rʌ hįci-kʔí-wí,art./alto=2ª p.=dual,36
+8g,Ellos son altos (dual).,rʌ hįci-wí,art./alto=dual,36
+8h,Nosotros somos altos (pl. excl.).,rʌ hįci-gí-hé,art./alto=1ª p.=pl. excl.,36
+8i,Nosotros somos altos (pl. incl.).,rʌ hįci-gí-hʉ́,art./alto=1ª p.=pl.,36
+8j,Ustedes son altos (pl.).,rʌ hįci-kʔí-hʉ́,art./alto=2ª p.=pl.,36
+8k,Ellos son altos (pl.).,rʌ hįci-hʉ́,art./alto=pl.,36
+8l,Yo soy chaparro.,drʌ-dǒtʔǐ-(gó),1ª p. cont. pres.=chaparro=(enf. 1ª p.),36
+8m,Tú eres chaparro.,grʌ-dǒtʔǐ,2ª p. cont. pres.=chaparro,36
+8n,Él es chaparro.,rʌ-dǒtʔǐ,3ª p. cont. pres.,36
+8o,Nosotros somos chaparros (dual excl.).,dia-dǒtʔǐ-bé,1ª p. no sing.=chaparro=dual excl.,36
+8p,Nosotros somos chaparros (dual incl.).,dia-dǒtʔǐ-wí,1ª p. no sing.=chaparro=dual,36
+8q,Ustedes son chaparros (dual).,gia-dǒtʔǐ-wí,2ª p. no sing.=chaparro=dual,36
+8r,Ellos son chaparros (dual).,yʌ-dǒtʔǐ-wí,3ª p. no sing.=chaparro=dual,36
+8s,Nosotros somos chaparros (pl. excl.).,dia-dǒtʔǐ-hé,3ª p. no sing.=chaparro=pl. excl.,36
+8t,Nosotros somos chaparros (pl. incl.).,dia-dǒtʔǐ-hʉ́,1ª p. no pl.=chaparro=pl.,36
+8u,Ustedes son chaparros (pl.).,gia-dǒtʔǐ-hí,2ª p. no sing.=chaparro=pl.,36
+8v,Ellos son chaparros (pl.).,yʌ-dǒtʔǐ-hʉ́,3ª p. no sing.=chaparro=pl.,36
+8w,Yo soy gordo.,rʌ nǒ-hkí,art./gordo=1ª p.,36
+8x,Tú eres gordo.,rʌ nǒ-ʔkí,art./gordo=2ª p.,36
+8y,Él es gordo.,rʌ nǒhó,art./gordo,36
+8z,Nosotros somos gordos (dual excl.).,rʌ nǒ-hkí-bé,art./gordo=1ª p.=dual excl.,36
+8aa,Nosotros somos gordos (dual incl.).,rʌ nǒ-hkí-wí,art./gordo=1ª p.=dual,36
+8ab,Ustedes son gordos.,rʌ nǒ-ʔkí-wí,art./gordo=2ª p.=dual,36
+8ac,Ellos son gordos (dual).,rʌ nǒ-hmʉ́,art./gordo=3ª p. dual,36
+8ad,Nosotros somos gordos (pl. excl.).,rʌ nǒ-hkí-hé,art./gordo=1ª p.=pl. excl.,36
+8ae,Nosotros somos gordos (pl. incl.).,rʌ nǒ-hkí-hʉ́,art./gordo=1ª p.=pl.,36
+8af,Ustedes son gordos (pl.).,rʌ nǒ-ʔkí-hʉ́,art./gordo=2ª p.=pl.,36
+8ag,Ellos son gordos (pl.).,rʌ nǒ-hmʉ́,3ª p. cont. pres.=gordo=pl.,36
+8ah,Yo soy flaco.,drʌ-ndǒyó,1ª p. cont. pres.=flaco,36
+8ai,Tú eres flaco.,grʌ-ndǒyó,2ª p. cont. pres.=flaco,36
+8aj,Él es flaco.,grʌ-ndǒyó,3ª p. cont. pres.=flaco,36
+8ak,Nosotros somos flacos (dual excl.).,dia-ndǒyó-bé,1ª p. no sing. cont. pres.=flaco=dual excl.,36
+8al,Nosotros somos flacos (dual incl.).,día-ndǒyó-wí,1ª p. no sing. cont. pres.=flaco=dual,36
+8am,Ustedes son flacos,dia-ndǒyó-wí,2ª p. no sing. cont. pres.=flaco=dual,36
+8an,Ellos son flacos (dual).,yʌ-ndǒyó-wí,3ª p. no sing. cont. pres.=flaco=dual,36
+8ao,Nosotros somos flacos (pl. excl.).,dia-ndǒyó-hé,1ª p. no sing. cont. pres.=flaco=excl. pl.,36
